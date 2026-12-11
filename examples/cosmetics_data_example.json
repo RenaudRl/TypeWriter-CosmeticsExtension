@@ -1,0 +1,1 @@
+{"id":"cosmetics_data_example","name":"cosmetics_data_example","type":"static","chapter":"Cosmetics","priority":0,"version":"0.9.0-beta-177","entries":[{"id":"example_player_cosmetics","name":"example_player_cosmetics","type":"player_cosmetics_artifact","artifactId":"example-player-cosmetics"}]}

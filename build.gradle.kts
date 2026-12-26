@@ -10,7 +10,7 @@ plugins {
 val omniGuiVersion = "0.21"
 
 group = "btcrenaud"
-version = "0.1.0"
+version = "0.1.1"
 
 base {
     archivesName.set("CosmeticsExtension")
@@ -41,7 +41,7 @@ dependencies {
     // Entity: the item_display (or any entity definition) that draws a cosmetic, and its display properties.
     implementation("com.typewritermc:EntityExtension:0.9.0")
     compileOnly("btcrenaud:Typewriter-OmniGUIExtension:v$omniGuiVersion@jar")
-    compileOnly("com.github.retrooper:packetevents-spigot:2.13.0")
+    compileOnly("com.github.retrooper:packetevents-spigot:2.15.1")
     compileOnly("com.github.Tofaa2.EntityLib:api:2.4.11")
     // The stored cosmetics are JSON documents.
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
@@ -50,7 +50,7 @@ dependencies {
     testImplementation("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
     testImplementation("com.typewritermc:engine-paper:0.9.0")
     testImplementation("com.typewritermc:EntityExtension:0.9.0")
-    testImplementation("com.github.retrooper:packetevents-spigot:2.13.0")
+    testImplementation("com.github.retrooper:packetevents-spigot:2.15.1")
     testImplementation("io.kotest:kotest-runner-junit5:5.9.1")
     testImplementation("io.kotest:kotest-assertions-core:5.9.1")
     testImplementation("io.mockk:mockk:1.13.11")
@@ -75,7 +75,7 @@ typewriter {
             "permission or criteria, item-model skins, and 3D models attached to players (worn on the back, held in the " +
             "hand, orbiting, floating or following like a companion), with an OmniGUI menu. Any entity definition draws " +
             "a cosmetic (an item_display holding any item); BetterModel and CraftEngine are optional."
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
 

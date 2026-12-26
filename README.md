@@ -15,7 +15,7 @@ behind). Players pick them in an OmniGUI menu.
 
 | Dependency | Required | Why |
 |---|---|---|
-| Typewriter `0.9.0-beta-177` | yes | engine |
+| Typewriter `0.9.0-beta-178` | yes | engine |
 | EntityExtension (Typewriter) | yes | draws attached cosmetics as entities (`item_display_definition`, any entity definition) |
 | OmniGUI extension `0.21+` | for the menu | `/tw cosmetics` and the `cosmetics_menu` action; without it the menu answers `menuUnavailableMessage` and the rest still works |
 | BetterModel extension `1.6+` | no | an attached cosmetic may use a `bettermodel_definition`; other players see it and BONE models ride their owner through `addViewer`, `rideOwner`, `turnWithBody`, `holdIdle` and `dropHitboxes` |
